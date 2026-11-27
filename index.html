@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ padding:20px;
+ background:#101a23;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+.card{
+ background:#1b2b37;
+ border-radius:18px;
+ padding:25px 18px;
+}
+h1{color:#25D366;font-size:27px}
+p{color:#aabac5;font-size:13px;line-height:1.7}
+.games{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:10px;
+ margin:20px 0;
+}
+.game{
+ background:#263b48;
+ padding:15px 5px;
+ border-radius:12px;
+ font-size:14px;
+}
+.open{
+ display:block;
+ background:#25D366;
+ color:#062b16;
+ padding:16px;
+ border-radius:12px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:20px;
+}
+.small{font-size:10px;color:#8298a6}
+</style>
+</head>
+<body>
+
+<div class="card">
+ <h1>SKS GAME HUB 🎮</h1>
+ <p>Welcome to your gaming destination!</p>
+
+ <div class="games">
+  <div class="game">🏃<br>Subway Rush</div>
+  <div class="game">🛕<br>Temple Escape</div>
+  <div class="game">🐍<br>Snake Master</div>
+  <div class="game">🧩<br>2048 Puzzle</div>
+  <div class="game" style="grid-column:span 2">
+   🏓 Ping Pong
+  </div>
+ </div>
+
+ <a class="open"
+ href="https://game-nine-inky.vercel.app">
+ OPEN GAME HUB 🚀
+ </a>
+
+ <p class="small">
+ Play games • Save scores • Compete globally
+ </p>
+</div>
+
+</body>
+</html>
